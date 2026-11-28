@@ -1,0 +1,20 @@
+.shell {
+  display: grid;
+  grid-template-columns: 188px minmax(0,1.28fr) minmax(0,.8fr);
+  grid-template-areas: 'nav mast mast' 'nav metrics tools' 'nav queue queue' 'nav plot detail' 'nav proof detail' 'nav foot foot';
+  grid-auto-rows: min-content;
+  gap: 13px;
+  padding: clamp(18px,2.8vw,42px);
+  max-width: 1720px;
+  margin-inline: auto;
+}
+
+
+.mast { border-top: 6px solid #58616a; padding: 14px 0 7px; }
+.nav { display: flex; flex-direction: column; align-items: start; gap: 20px; padding: 15px 12px; background: #d9d9d2; border-left: 2px solid #acb2b5; }
+.kpi { background: #efefe8; border-top: 2px solid #abadad; }
+.tools { justify-self: end; }
+.street-meter { display: grid; grid-template-columns: 45px minmax(55px,1fr) 61px; align-items: center; gap: 8px; margin-bottom: 5px; }
+.street-rail { height: 8px; background: #d7dcda; border-bottom: 1px solid #a4aca9; }
+.sediment { display: block; height: 8px; background: #738782; }
+.list-panel #list { display: grid; grid-template-columns: repeat(auto-fit,minmax(205px,1fr)); }
